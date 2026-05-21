@@ -22,13 +22,13 @@ public class Student {
     public Student(String name, double gpa, int id) {
         // TODO: validate and assign fields
         if(name ==null ||name.trim().isEmpty()){
-            throw new IllegalArgumentException("nope");
+            throw new IllegalArgumentException("Name cannot be Null");
         }
         if(gpa<0.0 || gpa>4.0){
-            throw new IllegalArgumentException("nuh uh");
+            throw new IllegalArgumentException("Gpa must be between 0.0 and 4.0");
         }
         if(id<=0){
-            throw new IllegalArgumentException("nah");
+            throw new IllegalArgumentException("Id must be greater than 0");
         }
 
        this.name=name;
